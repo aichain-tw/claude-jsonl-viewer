@@ -26,6 +26,21 @@ Claude Code conversations are stored as JSONL files under:
 
 These logs are powerful but hard to read directly. This viewer turns them into an easy conversation experience with project grouping, timeline-style messages, and code-friendly rendering.
 
+## Problems This Solves
+
+- Raw JSONL is hard to scan during daily work.
+- Long threads are difficult to navigate and review.
+- Code-heavy responses are painful to read in plain logs.
+- Main and subagent conversations are mixed and easy to lose.
+- Many users do not want to upload internal logs to third-party services.
+
+## How this project helps
+
+- Converts logs into a ChatGPT-like timeline UI.
+- Adds project grouping, subagent filters, and quick jumps.
+- Improves code readability with copy/collapse/full-view tools.
+- Keeps parsing local in your browser for privacy.
+
 ## Features
 
 - Pure frontend (`index.html` + vanilla JavaScript + CSS)
