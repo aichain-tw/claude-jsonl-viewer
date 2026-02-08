@@ -43,8 +43,8 @@ These logs are powerful but hard to read directly. This viewer turns them into a
 
 1. Download or clone this repository.
 2. Open `index.html` in a Chromium-based browser.
-3. Click `選擇資料夾` and choose your Claude JSONL root folder (usually `~/.claude/projects/`).
-4. Click `載入對話`.
+3. Click the folder picker button (`選擇資料夾`) and choose your Claude JSONL root folder (usually `~/.claude/projects/`).
+4. Click the import button (`載入對話`).
 5. Select a conversation from the left panel and start browsing.
 
 ## Privacy
